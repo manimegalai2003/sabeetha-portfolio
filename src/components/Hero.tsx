@@ -31,7 +31,7 @@ const Hero = () => {
             Full Stack Developer
           </p>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-            M.E-CSE graduate from <span className="text-accent font-medium">KGiSL</span>, specializing in creating modern, responsive web applications with React, JavaScript, and cutting-edge technologies.
+            M.E-CSE graduate <span className="text-accent font-medium"></span>, specializing in creating modern, responsive web applications with React, JavaScript, and cutting-edge technologies.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 mb-12">
@@ -55,7 +55,7 @@ const Hero = () => {
 
           <div className="flex items-center justify-center gap-4">
             <a
-              href="https://github.com/dashboard"
+              href="https://github.com/sabeetha365"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 rounded-full bg-secondary/50 backdrop-blur-sm flex items-center justify-center hover:bg-accent hover:scale-110 transition-all duration-300"
@@ -63,7 +63,7 @@ const Hero = () => {
               <Github className="h-5 w-5" />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/sabeetha-m-97ba41248/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 rounded-full bg-secondary/50 backdrop-blur-sm flex items-center justify-center hover:bg-accent hover:scale-110 transition-all duration-300"
